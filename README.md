@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Maruti Waghmode
+# 👋 Hi, I'm Maruti
 
 ### Aspiring Software Developer | Java Full Stack Developer | Problem Solver
 
